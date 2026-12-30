@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.hallmark/
+.taste-skill/
+.test-artifacts/
+test-results/
+playwright-report/
+coverage/
+.vite/
+.env*
+*.local
+*.log
+.DS_Store
+Thumbs.db

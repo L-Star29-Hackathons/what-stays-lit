@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<defs>
+ <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#e37b48"/><stop offset=".54" stop-color="#ffde87"/><stop offset="1" stop-color="#fff2b2"/></linearGradient>
+ <linearGradient id="face" x2=".8" y2=".3"><stop stop-color="#ffb761"/><stop offset=".32" stop-color="#da7b43"/><stop offset="1" stop-color="#9c462e"/></linearGradient>
+ <linearGradient id="denim" x2=".85" y2="1"><stop stop-color="#699980"/><stop offset="1" stop-color="#173e42"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ffffba"/><stop offset=".25" stop-color="#ffe176" stop-opacity=".62"/><stop offset="1" stop-color="#ffb52b" stop-opacity="0"/></radialGradient>
+ <g id="light"><circle r="27" fill="url(#halo)"/><path d="M-4-8h8v9h-8z" fill="#372f29"/><ellipse cy="5" rx="6" ry="9" fill="#fffbbc"/></g>
+ <g id="eyes" fill="none" stroke="#362329" stroke-width="3.3" stroke-linecap="round">
+  <path d="M-23 0q5-8 12-2M8-2q6-7 12 0M-12 13q10 13 22-1"/>
+  <path d="M-2 1l-3 7 5 1" stroke="#843f30" stroke-width="2"/>
+ </g>
+ <g id="tree" fill="#28514b"><path d="M0-84l-15 37 8-4-17 31 11-5-17 25h60l-17-25 11 5L8-51l8 6z"/></g>
+</defs>
+<path fill="url(#dusk)" d="M0 0h480v224H0z"/>
+<circle cx="89" cy="124" r="74" fill="#ffdd7b"/><circle cx="89" cy="124" r="54" fill="#fff2ad"/>
+<path d="M0 87l58-1 21 4-79 5zm90 30 31-5 55-2 42 7zm142-42 58-6 56 4-37 3z" fill="#fff1b2"/>
+<path d="M0 151l58-8 36 11 65-20 57 12 64-30 76 8 80-33 44 10v129H0" fill="#cd7644"/>
+<path d="M0 128l56 30 41-4 58 15 61-14 72-12 61 7 86-31 45 12v115H0" fill="#95654b"/>
+<path d="M0 157l77 18 86 7 87-35 74 23 72-12 84-30v186H0" fill="#537064"/>
+<use href="#tree" x="44" y="213"/><use href="#tree" x="92" y="235"/><use href="#tree" x="437" y="192"/>
+<path d="M0 0h20l11 145 31-23-32 43 4 110H0zM480 0h-14l-9 236h23z" fill="#183a3b"/>
+<path d="M0 190l82 19 86-6 79 16 233-48v189H0" fill="#244341"/>
+<path d="M0 238h480v12H0z" fill="#805034"/>
+<!-- Lights along the porch -->
+<path d="M-8 1q119 86 261 28 120-55 250 20M289-12q107 86 207 66" stroke="#2c3430" fill="none" stroke-width="3"/>
+<use href="#light" x="44" y="37"/><use href="#light" x="111" y="55"/><use href="#light" x="180" y="55"/><use href="#light" x="245" y="39"/><use href="#light" x="377" y="49"/><use href="#light" x="438" y="64"/>
+<!-- A shoulder to lean on -->
+<g stroke="#292c2d" stroke-width="3.4" stroke-linejoin="round">
+ <path d="M211 184l-48 18q-40 20-48 89l156 58 80-111-38-39-49-17z" fill="url(#denim)"/>
+ <path d="M210 172l-12 35 51 26 22-34-8-37z" fill="#9f492b"/>
+ <path d="M203 185l45 44 21-43 16 18-17 29-18-1-14 20-49-41z" fill="#d4c48e"/>
+ <g transform="translate(234 139) rotate(-8)">
+  <path d="M-44 5q-22-32 0-56 13-16 51-13 41 2 38 47L39 9z" fill="#1b3034"/>
+  <path d="M-38-5q-16-7-11 11 3 13 13 13 6 29 35 33 34-1 39-37 12 1 12-17 0-9-11-4l-2-24Q1-20-25-36l-12 13z" fill="url(#face)"/>
+  <path d="M-35 15q12 14 23 3 14-7 24 1 13 9 25-6-8 39-36 40-27 0-36-38z" fill="#443331" stroke="none"/>
+  <path d="M-16 25q16 13 31-1" stroke="#ffdaa0" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M-26-4q6-5 14 0m23 0q7-6 14 1m-26 1-4 13 10-1" fill="none" stroke-linecap="round"/>
+  <path d="M-37-13h31v10q-2 16-16 14-13-2-14-14zm44 0h29v11q-2 14-15 13Q7 9 7-4zm-13 4H7" fill="none"/>
+  <path d="M-43-5l-2-16 12-12-3 23m70-21 8 3-3 21z" stroke="none" fill="#d0b27e"/>
+  <path d="M-42-36q14-27 46-23" stroke="#eaaf64" stroke-linecap="round" fill="none"/>
+ </g>
+ <!-- Left, marigold scarf -->
+ <g transform="translate(142 191) rotate(11)">
+  <path d="M-58-17q1-54 53-55 52-2 54 55 1 33 30 57 21 33 1 76l-141 6q-28-37-12-67z" fill="#1f3435"/>
+  <path d="M-11 30l-9 24-39 22-7 101 167-3L59 73 25 50 18 25z" fill="#c56536"/>
+  <path d="M-40-17q16-2 27-23Q4-18 33-22l4 26q1 32-33 41-35 0-42-32-14-4-13-18 1-10 11-4z" fill="url(#face)"/>
+  <use href="#eyes" y="2"/><circle cy="-15" r="3" stroke="none" fill="#842921"/>
+  <circle cx="-41" cy="20" r="6" fill="#f8c65d"/><path d="M-57 13q-8-72 50-81" stroke="#e6a358" fill="none"/>
+  <path d="M-30 49Q9 86 48 49L95 92l-4 72H-81l-10-70z" fill="#e5a94b"/>
+  <path d="M-19 40q21 40 62 9l16 14q-18 30-45 26l30 75H16l-47-100z" fill="#ffdb87"/>
+  <path d="M-34 90l31 73m-47-54 21 54" stroke="#b66a38"/>
+ </g>
+ <!-- The photographer, still leaning into the frame -->
+ <g class="photographer">
+<path d="M311 198q28-13 62-3l64 38q28 15 56 85l-9 55H300z" fill="#dc5726"/>
+ <path d="M347 178l-29 37 24 69 56-43-17-53z" fill="#f88b36"/>
+ <path d="M325 191l-26 11-1 49 42 26-8-44 47-8 16-29-8-22z" fill="#f4d49c"/>
+ <path d="M363 169l-50 25 5 33 50-8 16-28z" fill="#ac522f"/>
+ <g transform="translate(345 155) rotate(19)">
+  <path d="M-46 4q-23-12-10-37-12-13 7-28 2-14 21-13 9-14 27-6 21-9 28 5 23-2 25 17 19 14 6 28 7 18-14 33z" fill="#192e33"/>
+  <path d="M-43-24q15 1 23-16 22 11 47 3 2 17 13 24 13-13 16 1 0 16-16 21-7 38-43 40-33 0-40-38z" fill="url(#face)"/>
+  <use href="#eyes" x="-5" y="-2"/>
+  <path d="M-21 13q10 29 28-2-16 6-28 2z" fill="#fff0c0" stroke-width="2.5"/>
+  <path d="M-32-14q7-7 17-3m18 1q8-5 16 1" stroke-linecap="round" fill="none" stroke-width="5"/>
+  <path d="M-50-42q-13-19 8-22 4-15 18-9 10-12 24-5" fill="none" stroke="#ffbd63" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <path d="M397 193q48 16 50 53l-30 1 6 21-83 62 7-70z" fill="#f1782f"/>
+ <path d="M395 193l-23 54-29 59 31-57 46-28z" fill="#ffc16a" stroke="none"/>
+ <path d="M427 286l-22 55 66 18m-48-82-37 36" fill="none"/>
+ <path d="M356 287l-11 68" stroke="#f5be70" stroke-width="5"/>
+ </g>
+<!-- In front -->
+ <g transform="translate(243 263) rotate(-6)">
+  <path d="M-47-5q-21-11-7-31 4-31 42-29 25-10 50 12 22 13 10 44l10 55-85 24-31-33z" fill="#263135"/>
+  <path d="M-14 24l-8 18-31 10-33 68h176Q80 52 27 46l-8-29z" fill="url(#denim)"/>
+  <path d="M-38-18q20 0 31-19Q7-21 37-24l2 17q15-4 10 10-3 9-11 9-9 30-35 30-30 0-39-31-19-7-13-17 3-6 10-1z" fill="#e08b53"/>
+  <use href="#eyes" transform="translate(1 1) scale(.93)"/>
+  <path d="M-24 42q22 23 49 0l9 8q-30 35-66 0z" fill="#f4d79c"/>
+  <path d="M-48 81H58m-112 14H64" stroke="#94ad83" stroke-width="6"/>
+  <path d="M-51-34q-1-17 26-25" stroke="#e69550" stroke-linecap="round" fill="none"/>
+ </g>
+</g>
+<!-- Timer -->
+<g transform="translate(9 211) rotate(-6 50 80)">
+ <path d="M43 119v54m18-54v54" stroke="#10282c" stroke-width="12"/>
+ <rect x="2" y="1" width="104" height="137" rx="17" fill="#395251" stroke="#112328" stroke-width="5"/>
+ <rect x="9" y="8" width="90" height="122" rx="11" fill="#101f26"/>
+ <path d="M39 14h23M16 43V31h13m49 0h13v12M16 85v12h13m49 0h13V85" stroke="#f5dfa4" stroke-width="3" fill="none"/>
+ <circle cx="54" cy="65" r="30" stroke="#ffc057" stroke-width="3" fill="#22383a"/>
+ <path d="M34 59l6-5v22m15-22a7 7 0 0 1 7 7v8a7 7 0 0 1-14 0v-8a7 7 0 0 1 7-7zm18 9q-9-3-7 3l6 4q3 6-7 4" stroke="#fff2c7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <circle cx="54" cy="113" r="9" fill="#fff1c4"/><circle cx="85" cy="17" r="4" fill="#fc672c"/>
+</g>
+<path d="M78 204l14-11m-29 5 1-18m-20 20-11-10" stroke="#fff0a6" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+/* Hallmark · shape: app screen · genre: editorial · theme: custom
+ * paper: oklch(96.7% .015 95) · accent: oklch(32% .05 160) · display: Fraunces · body: DM Sans
+ * nav: board controls · signature: jumper between two hopes · states: lit, blocked, repaired, resting
+ * axes: light/roman-serif/warm · posture: committed · v2.0.0 */
+/* Hallmark · pre-emit critique: at narrow widths recompose the board and move each caption alongside its art. */
+:root{
+ --color-paper:#f7f4e9; --color-ink:#153529; --color-muted:#435a4f; --color-accent:#173d30; --color-accent-ink:#fff9e3; --jumper:#fa7629;
+ --color-focus:#a93802; --line:#bec1af; --edge:#9caa99; --ivory:#fff9e3; --silk:#eeeeda; --shade:#173d30;
+ --dim:#d8d9c7; --warm:#ffd38a; --trace:#a88550; --live:#ffc975; --label:#2f5543; --pale:#eeecdd;
+ --color-field:#154637; --dark:#0e2c21; --well:#081b15; --shine:#ffffff69; --highlight:#ffffff94; --shadow:#35250e42;
+ --drop:#2c1c083b; --mist:#fdfbf3; --lamp:#ffd451; --bronze:#b7803f; --tone:#fff4c6;
+ --font-display:'Fraunces',Georgia,serif; --font-body:'DM Sans',Arial,sans-serif; --mono:'Plex',monospace;
+ --text-md:1rem; --space-3xl:1rem; --ease-out:cubic-bezier(.23,1,.32,1); --ease-flip:cubic-bezier(.77,0,.175,1)
+}
+@font-face{font-family:'Fraunces';font-weight:100 900;font-display:swap;src:url('./src/fonts/fraunces.woff2') format('woff2')}
+@font-face{font-family:'DM Sans';font-weight:100 900;font-display:swap;src:url('./src/fonts/dm-sans.woff2') format('woff2')}
+@font-face{font-family:'Plex';font-weight:400;font-display:swap;src:url('./src/fonts/plex.woff2') format('woff2')}
+
+
